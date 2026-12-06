@@ -1,0 +1,1122 @@
+[
+  {
+    "option": "Filipinas",
+    "successPercent": 55,
+    "displayedRate": "55%",
+    "availability": "Más de 10.000",
+    "priceA": 2,
+    "modality": "Activación"
+  },
+  {
+    "option": "Colombia",
+    "successPercent": 50,
+    "displayedRate": "50%",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Canadá",
+    "successPercent": 61,
+    "displayedRate": "61%",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Tailandia",
+    "successPercent": 50,
+    "displayedRate": "50%",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Estados Unidos",
+    "successPercent": 76,
+    "displayedRate": "76%",
+    "availability": "Más de 10.000",
+    "priceA": 13,
+    "modality": "Activación"
+  },
+  {
+    "option": "Estados Unidos Premium",
+    "successPercent": 77,
+    "displayedRate": "77%",
+    "availability": "Menos de 1.000",
+    "priceA": 13,
+    "modality": "Activación"
+  },
+  {
+    "option": "Japón",
+    "successPercent": 25,
+    "displayedRate": "25%",
+    "availability": "Más de 10.000",
+    "priceA": 6,
+    "modality": "Activación"
+  },
+  {
+    "option": "México",
+    "successPercent": 30,
+    "displayedRate": "30%",
+    "availability": "Más de 10.000",
+    "priceA": 7,
+    "modality": "Activación"
+  },
+  {
+    "option": "Brasil",
+    "successPercent": 27,
+    "displayedRate": "27%",
+    "availability": "Más de 10.000",
+    "priceA": 10,
+    "modality": "Activación"
+  },
+  {
+    "option": "Australia",
+    "successPercent": 34,
+    "displayedRate": "34%",
+    "availability": "Más de 1.000",
+    "priceA": 17,
+    "modality": "Activación"
+  },
+  {
+    "option": "Indonesia",
+    "successPercent": 18,
+    "displayedRate": "18%",
+    "availability": "Más de 10.000",
+    "priceA": 2,
+    "modality": "Activación"
+  },
+  {
+    "option": "Chile",
+    "successPercent": 20,
+    "displayedRate": "20%",
+    "availability": "Más de 1.000",
+    "priceA": 2,
+    "modality": "Activación"
+  },
+  {
+    "option": "Sudáfrica",
+    "successPercent": 19,
+    "displayedRate": "19%",
+    "availability": "Más de 1.000",
+    "priceA": 2,
+    "modality": "Activación"
+  },
+  {
+    "option": "Palestina",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 2,
+    "modality": "Activación"
+  },
+  {
+    "option": "Mongolia",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Senegal",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Suazilandia (Esuatini)",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Yibuti",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Tanzania",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Vietnam",
+    "successPercent": 8,
+    "displayedRate": "8%",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Togo",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Madagascar",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Marruecos",
+    "successPercent": 11,
+    "displayedRate": "11%",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Comoras",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Seychelles",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Mozambique",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Reino Unido",
+    "successPercent": 10,
+    "displayedRate": "10%",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Sudán del Sur",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "San Vicente y las Granadinas",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Guinea-Bisáu",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Antigua y Barbuda",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Brunéi",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Guadalupe",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Belice",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Namibia",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Dominica",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Barbados",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Santa Lucía",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Aruba",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Nueva Caledonia",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Santo Tomé y Príncipe",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Eritrea",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Islas Caimán",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Anguila",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Menos de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Guayana Francesa",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Menos de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Sierra Leona",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Menos de 1.000",
+    "priceA": 3,
+    "modality": "Activación"
+  },
+  {
+    "option": "Uzbekistán",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Bolivia",
+    "successPercent": 3,
+    "displayedRate": "3%",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Lesoto",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Guinea",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Tayikistán",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Ghana",
+    "successPercent": 4,
+    "displayedRate": "4%",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Libia",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "República Democrática del Congo",
+    "successPercent": 3,
+    "displayedRate": "3%",
+    "availability": "Más de 1.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Niue",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Menos de 1.000",
+    "priceA": 4,
+    "modality": "Activación"
+  },
+  {
+    "option": "Argelia",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Afganistán",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Bután",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Fiyi",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Malí",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Botsuana",
+    "successPercent": 15,
+    "displayedRate": "15%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Granada",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Turkmenistán",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Nicaragua",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Níger",
+    "successPercent": 5,
+    "displayedRate": "5%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Albania",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Somalia",
+    "successPercent": 3,
+    "displayedRate": "3%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Papúa Nueva Guinea",
+    "successPercent": 5,
+    "displayedRate": "5%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Jamaica",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Maldivas",
+    "successPercent": 5,
+    "displayedRate": "5%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Chad",
+    "successPercent": 6,
+    "displayedRate": "6%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Guyana",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Guatemala",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Bahamas",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Malaui",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Ecuador",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Venezuela",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Uganda",
+    "successPercent": 12,
+    "displayedRate": "12%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Túnez",
+    "successPercent": 9,
+    "displayedRate": "9%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Benín",
+    "successPercent": 11,
+    "displayedRate": "11%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Liberia",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Georgia",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Burundi",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Gabón",
+    "successPercent": 3,
+    "displayedRate": "3%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Kirguistán",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Panamá",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Cuba",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Montserrat",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Mauricio",
+    "successPercent": 3,
+    "displayedRate": "3%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Etiopía",
+    "successPercent": 4,
+    "displayedRate": "4%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Honduras",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Líbano",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Ruanda",
+    "successPercent": 6,
+    "displayedRate": "6%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Reunión",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Surinam",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Camboya",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Laos",
+    "successPercent": 8,
+    "displayedRate": "8%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Islandia",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Hong Kong",
+    "successPercent": 17,
+    "displayedRate": "17%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Guinea Ecuatorial",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Gambia",
+    "successPercent": 5,
+    "displayedRate": "5%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Cabo Verde",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Burkina Faso",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Haití",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "San Cristóbal y Nieves",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Azerbaiyán",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "República Dominicana",
+    "successPercent": 3,
+    "displayedRate": "3%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Trinidad y Tobago",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Samoa",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Costa Rica",
+    "successPercent": 5,
+    "displayedRate": "5%",
+    "availability": "Más de 1.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Baréin",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Uruguay",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 1.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Siria",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Menos de 1.000",
+    "priceA": 5,
+    "modality": "Activación"
+  },
+  {
+    "option": "Armenia",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 6,
+    "modality": "Activación"
+  },
+  {
+    "option": "Catar",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 6,
+    "modality": "Activación"
+  },
+  {
+    "option": "Irán",
+    "successPercent": 12,
+    "displayedRate": "12%",
+    "availability": "Más de 10.000",
+    "priceA": 6,
+    "modality": "Activación"
+  },
+  {
+    "option": "Myanmar",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 6,
+    "modality": "Activación"
+  },
+  {
+    "option": "Timor-Leste",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 6,
+    "modality": "Activación"
+  },
+  {
+    "option": "Bangladés",
+    "successPercent": 3,
+    "displayedRate": "3%",
+    "availability": "Más de 10.000",
+    "priceA": 7,
+    "modality": "Activación"
+  },
+  {
+    "option": "Congo",
+    "successPercent": 21,
+    "displayedRate": "21%",
+    "availability": "Más de 10.000",
+    "priceA": 7,
+    "modality": "Activación"
+  },
+  {
+    "option": "Perú",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 7,
+    "modality": "Activación"
+  },
+  {
+    "option": "Sudán",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 7,
+    "modality": "Activación"
+  },
+  {
+    "option": "Costa de Marfil",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 7,
+    "modality": "Activación"
+  },
+  {
+    "option": "República Centroafricana",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 7,
+    "modality": "Activación"
+  },
+  {
+    "option": "Puerto Rico",
+    "successPercent": 8,
+    "displayedRate": "8%",
+    "availability": "Más de 1.000",
+    "priceA": 7,
+    "modality": "Activación"
+  },
+  {
+    "option": "Irak",
+    "successPercent": 4,
+    "displayedRate": "4%",
+    "availability": "Más de 10.000",
+    "priceA": 9,
+    "modality": "Activación"
+  },
+  {
+    "option": "Paraguay",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 9,
+    "modality": "Activación"
+  },
+  {
+    "option": "Serbia",
+    "successPercent": 6,
+    "displayedRate": "6%",
+    "availability": "Más de 10.000",
+    "priceA": 9,
+    "modality": "Activación"
+  },
+  {
+    "option": "Yemen",
+    "successPercent": 2,
+    "displayedRate": "2%",
+    "availability": "Más de 10.000",
+    "priceA": 9,
+    "modality": "Activación"
+  },
+  {
+    "option": "Omán",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 9,
+    "modality": "Activación"
+  },
+  {
+    "option": "Nueva Zelanda",
+    "successPercent": 14,
+    "displayedRate": "14%",
+    "availability": "Más de 10.000",
+    "priceA": 9,
+    "modality": "Activación"
+  },
+  {
+    "option": "Kuwait",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 9,
+    "modality": "Activación"
+  },
+  {
+    "option": "Macao",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 9,
+    "modality": "Activación"
+  },
+  {
+    "option": "India",
+    "successPercent": 15,
+    "displayedRate": "15%",
+    "availability": "Más de 1.000",
+    "priceA": 11,
+    "modality": "Activación"
+  },
+  {
+    "option": "Bielorrusia",
+    "successPercent": 1,
+    "displayedRate": "1%",
+    "availability": "Más de 10.000",
+    "priceA": 13,
+    "modality": "Activación"
+  },
+  {
+    "option": "El Salvador",
+    "successPercent": 3,
+    "displayedRate": "3%",
+    "availability": "Más de 1.000",
+    "priceA": 13,
+    "modality": "Activación"
+  },
+  {
+    "option": "Israel",
+    "successPercent": 9,
+    "displayedRate": "9%",
+    "availability": "Más de 10.000",
+    "priceA": 17,
+    "modality": "Activación"
+  },
+  {
+    "option": "Turquía",
+    "successPercent": 4,
+    "displayedRate": "4%",
+    "availability": "Más de 10.000",
+    "priceA": 25,
+    "modality": "Activación"
+  },
+  {
+    "option": "Taiwán",
+    "successPercent": null,
+    "displayedRate": "No visible",
+    "availability": "Más de 10.000",
+    "priceA": 84,
+    "modality": "Activación"
+  },
+  {
+    "option": "Singapur",
+    "successPercent": 10,
+    "displayedRate": "10%",
+    "availability": "Más de 1.000",
+    "priceA": 209,
+    "modality": "Activación"
+  }
+]

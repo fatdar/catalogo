@@ -1,6 +1,6 @@
 # TODO — Catálogo WhatsApp SMS Virtual
 
-## Catálogo web responsive — pendiente
+## Catálogo web responsive — completo
 - Crear una página web sencilla y distintiva que presente toda la información recopilada del catálogo de números disponibles para WhatsApp de SMS Virtual.
 - Mostrar país u opción, disponibilidad observada, tasa de éxito cuando esté visible, precio observado y modalidad.
 - Incluir búsqueda por país u opción, filtros y ordenamiento por precio, disponibilidad y tasa de éxito.

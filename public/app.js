@@ -9,6 +9,9 @@ const resultsCount = document.querySelector('#results-count');
 const noResults = document.querySelector('#no-results');
 const loadError = document.querySelector('#load-error');
 const heroTotal = document.querySelector('#hero-total');
+const metricTotal = document.querySelector('#metric-total');
+const metricVisible = document.querySelector('#metric-visible');
+const metricUnknown = document.querySelector('#metric-unknown');
 
 let catalog = [];
 let descending = false;
@@ -129,6 +132,9 @@ try {
     sourceIndex: index
   }));
   heroTotal.textContent = catalog.length;
+  metricTotal.textContent = catalog.length;
+  metricVisible.textContent = catalog.filter((item) => item.successPercent !== null).length;
+  metricUnknown.textContent = catalog.filter((item) => item.successPercent === null).length;
   render();
 } catch (error) {
   console.error('No se pudo cargar el catálogo:', error);

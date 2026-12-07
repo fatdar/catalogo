@@ -1,5 +1,5 @@
 # Procedencia de los datos
 
-`catalog_smsvirtual.csv` es una consolidación de las opciones visibles para WhatsApp en `https://app.smsvirtual.org/`, servicio WA, pestaña Activación. La captura se observó el 6 de diciembre de 2026 con una sesión autenticada. El archivo tiene 140 opciones distintas y las columnas país u opción, tasa de éxito, disponibilidad mostrada, precio (A) y modalidad.
+`catalogo_whatsapp.csv` consolida 140 opciones observadas para WhatsApp el 6 de diciembre de 2026. Incluye país u opción, tasa de éxito, disponibilidad mostrada, precio en A y modalidad.
 
-Los valores son una fotografía, no un servicio de consulta en vivo. La disponibilidad puede cambiar; las celdas “No visible” indican que la tasa no se mostraba y no significan 0%. La unidad A se conserva tal como aparecía: su equivalencia monetaria no fue confirmada. No se seleccionó ni compró ningún número al recopilar estos datos.
+Los valores son una fotografía, no un servicio de consulta en vivo. La disponibilidad puede cambiar; “No visible” indica que la tasa no se mostraba y no significa 0%. La página conserva el precio fuente en A y calcula un precio final informativo como `(A × 900 COP) + 3.000 COP`, con conversión a USD a una tasa fija de 3.500 COP.

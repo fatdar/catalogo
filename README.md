@@ -1,12 +1,14 @@
-# Catálogo WA — SMS Virtual
+# DIXZ/WA — Catálogo de WhatsApp
 
-Una página estática y adaptable para explorar las opciones de WhatsApp que se observaron en el catálogo de SMS Virtual. Presenta país u opción, tasa de éxito visible, disponibilidad mostrada y precio en unidades A.
+Catálogo web adaptable para comparar opciones de números para WhatsApp por país, modalidad, disponibilidad, tasa de éxito y precio final. La interfaz conserva el precio fuente en A y permite ver el precio final en pesos colombianos o dólares estadounidenses.
 
-## Datos
+## Datos y precios
 
-El catálogo es una captura observada el 6 de diciembre de 2026 en [app.smsvirtual.org](https://app.smsvirtual.org/), servicio WA, pestaña Activación. Incluye 140 opciones. Los datos aparecen tanto en `data/catalog_smsvirtual.csv` como en `public/data/catalog.json`; este último es la fuente que consulta la interfaz. Las 63 tasas que no eran visibles se conservan como `null` y se presentan como “Sin dato visible”, nunca como 0%. Los niveles de disponibilidad y los precios se muestran tal como se recopilaron; “A” no se convierte a moneda.
+El catálogo contiene 140 opciones registradas en una observación del 6 de diciembre de 2026. Las tasas que no se veían se conservan como `null` y se presentan como “Sin dato visible”, nunca como 0%. La disponibilidad puede cambiar; la página no se actualiza en tiempo real ni realiza compras.
 
-La disponibilidad y la tasa pueden cambiar en el sitio de origen. Esta página **no es un inventario en tiempo real** ni realiza compras. No incluye un recolector ni una tarea programada.
+El cálculo del precio final es `(precio en A × 900 COP) + 3.000 COP`. La vista USD divide el precio final entre 3.500. Las tasas de conversión son fijas e informativas.
+
+Los datos están en `data/catalogo_whatsapp.csv` y `public/data/catalog.json`; este último archivo es el que consulta la interfaz.
 
 ## Ejecutar localmente
 
@@ -16,10 +18,10 @@ No se requieren dependencias de JavaScript. Con Python 3 instalado, desde la ra�
 python3 -m http.server 3000 --bind 0.0.0.0 --directory public
 ```
 
-Luego abre `http://localhost:3000`. La página ofrece búsqueda por país u opción; filtro de precio máximo, nivel de disponibilidad y tasa mínima; y ordenamiento por precio, disponibilidad, tasa o nombre.
+Luego abre `http://localhost:3000`. La página ofrece búsqueda por país u opción; filtros de precio máximo, nivel de disponibilidad y tasa mínima; ordenamiento por precio, disponibilidad, tasa o nombre; y botones visibles para cambiar entre COP y USD.
 
 ## Estructura
 
-- `public/`: página, estilos, lógica de filtros, JSON consumido por el navegador y manifiesto de ruta WebDev.
-- `data/catalog_smsvirtual.csv`: archivo fuente consolidado de la observación.
-- `TODO.md`: estado de los resultados solicitados.
+- `public/`: página, estilos, lógica de filtros y JSON consumido por el navegador.
+- `data/catalogo_whatsapp.csv`: archivo consolidado de la observación.
+- `TODO.md`: estado de los resultados del proyecto.

@@ -4,7 +4,8 @@ const priceFilter = document.querySelector('#price-filter');
 const stockFilter = document.querySelector('#stock-filter');
 const successFilter = document.querySelector('#success-filter');
 const sortSelect = document.querySelector('#sort-by');
-const currencySelect = document.querySelector('#currency-select');
+const currencyCopButton = document.querySelector('#currency-cop');
+const currencyUsdButton = document.querySelector('#currency-usd');
 const directionButton = document.querySelector('#sort-direction');
 const resultsCount = document.querySelector('#results-count');
 const noResults = document.querySelector('#no-results');
@@ -20,7 +21,7 @@ const USD_PER_COP = 3500;
 const MARGIN_COP = 3000;
 let catalog = [];
 let descending = false;
-let currency = currencySelect.value;
+let currency = 'COP';
 
 function normalize(value) {
   return String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
@@ -56,7 +57,7 @@ function setTheme(theme) {
   themeToggle.querySelector('.theme-icon').textContent = isDark ? '☀' : '☾';
   themeToggle.querySelector('.theme-label').textContent = isDark ? 'MODO CLARO' : 'MODO OSCURO';
   try {
-    localStorage.setItem('atlas-wa-theme', isDark ? 'dark' : 'light');
+    localStorage.setItem('dixz-wa-theme', isDark ? 'dark' : 'light');
   } catch {
     // El selector sigue funcionando aunque el navegador bloquee el almacenamiento local.
   }
@@ -64,7 +65,7 @@ function setTheme(theme) {
 
 let savedTheme = 'light';
 try {
-  savedTheme = localStorage.getItem('atlas-wa-theme') || 'light';
+  savedTheme = localStorage.getItem('dixz-wa-theme') || 'light';
 } catch {
   // Se conserva el tema claro como alternativa.
 }
@@ -133,14 +134,19 @@ function render() {
   resultsCount.innerHTML = `<strong>${filtered.length}</strong> de <strong>${catalog.length}</strong> opciones`;
 }
 
+function setCurrency(nextCurrency) {
+  currency = nextCurrency;
+  currencyCopButton.setAttribute('aria-pressed', String(currency === 'COP'));
+  currencyUsdButton.setAttribute('aria-pressed', String(currency === 'USD'));
+  render();
+}
+
 for (const control of [searchInput, priceFilter, stockFilter, successFilter, sortSelect]) {
   control.addEventListener(control === searchInput ? 'input' : 'change', render);
 }
 
-currencySelect.addEventListener('change', () => {
-  currency = currencySelect.value;
-  render();
-});
+currencyCopButton.addEventListener('click', () => setCurrency('COP'));
+currencyUsdButton.addEventListener('click', () => setCurrency('USD'));
 
 directionButton.addEventListener('click', () => {
   descending = !descending;

@@ -22,6 +22,7 @@
         <span>ATLAS<span class="wordmark-slash">/</span>WA</span>
       </a>
       <span class="header-note"><span class="live-dot" aria-hidden="true"></span> REGISTRO DE OBSERVACIÓN</span>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Activar modo oscuro" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">MODO OSCURO</span></button>
       <a class="source-link" href="https://app.smsvirtual.org/" target="_blank" rel="noopener noreferrer">SMS Virtual <span aria-hidden="true">↗</span></a>
     </header>
 
@@ -78,8 +79,8 @@
             <span class="search-input-wrap"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Ej. Japón, Premium…" autocomplete="off" /><kbd>/</kbd></span>
           </label>
           <label class="filter-field">
-            <span class="control-label">PRECIO MÁXIMO</span>
-            <span class="select-wrap"><select id="price-filter" aria-label="Filtrar por precio máximo"><option value="all">Cualquier precio</option><option value="3">Hasta 3 A</option><option value="5">Hasta 5 A</option><option value="10">Hasta 10 A</option><option value="20">Hasta 20 A</option><option value="50">Hasta 50 A</option></select><span aria-hidden="true">⌄</span></span>
+            <span class="control-label">COSTO BASE MÁXIMO · A</span>
+            <span class="select-wrap"><select id="price-filter" aria-label="Filtrar por costo base máximo en unidades A"><option value="all">Cualquier costo</option><option value="3">Hasta 3 A</option><option value="5">Hasta 5 A</option><option value="10">Hasta 10 A</option><option value="20">Hasta 20 A</option><option value="50">Hasta 50 A</option></select><span aria-hidden="true">⌄</span></span>
           </label>
           <label class="filter-field">
             <span class="control-label">DISPONIBILIDAD</span>
@@ -94,13 +95,16 @@
 
         <div class="results-bar">
           <p id="results-count" aria-live="polite">Cargando opciones…</p>
-          <label class="sort-control"><span>ORDENAR</span><select id="sort-by" aria-label="Ordenar opciones"><option value="price">Precio</option><option value="availability">Disponibilidad</option><option value="success">Tasa de éxito</option><option value="name">País u opción</option></select><button id="sort-direction" class="direction-button" type="button" aria-label="Orden ascendente" title="Orden ascendente">↑</button></label>
+          <div class="results-tools">
+            <label class="currency-control"><span>PRECIO FINAL</span><select id="currency-select" aria-label="Moneda del precio final"><option value="COP">COP · Pesos</option><option value="USD">USD · Dólares</option></select></label>
+            <label class="sort-control"><span>ORDENAR</span><select id="sort-by" aria-label="Ordenar opciones"><option value="price">Precio final</option><option value="availability">Disponibilidad</option><option value="success">Tasa de éxito</option><option value="name">País u opción</option></select><button id="sort-direction" class="direction-button" type="button" aria-label="Orden ascendente" title="Orden ascendente">↑</button></label>
+          </div>
         </div>
 
         <div class="table-wrap">
           <table class="catalog-table">
             <caption class="visually-hidden">Opciones de activación de WhatsApp observadas en SMS Virtual el 6 de diciembre de 2026</caption>
-            <thead><tr><th scope="col" class="index-col">N.º</th><th scope="col">PAÍS / OPCIÓN</th><th scope="col">TASA DE ÉXITO</th><th scope="col">DISPONIBILIDAD</th><th scope="col" class="price-heading">PRECIO <span>(A)</span></th></tr></thead>
+            <thead><tr><th scope="col" class="index-col">N.º</th><th scope="col">PAÍS / OPCIÓN</th><th scope="col">TASA DE ÉXITO</th><th scope="col">DISPONIBILIDAD</th><th scope="col" class="price-heading">BASE · VENTA</th></tr></thead>
             <tbody id="catalog-rows"><tr><td class="loading-cell" colspan="5">Preparando el mapa de opciones…</td></tr></tbody>
           </table>
         </div>
@@ -112,7 +116,7 @@
       <section class="field-note" aria-labelledby="note-title">
         <div class="note-number">NOTA<br />DE CAMPO<br /><span>02</span></div>
         <div class="note-copy"><p class="eyebrow">ANTES DE COMPARAR</p><h2 id="note-title">Una captura no es <em>una promesa.</em></h2></div>
-        <div class="note-detail"><p>La disponibilidad y las tasas pueden cambiar después de la observación. Los valores se muestran tal como fueron recopilados el <strong>6 de diciembre de 2026</strong>. “A” es la unidad que aparecía en SMS Virtual; no se ha confirmado su equivalencia monetaria. Cuando una tasa no se veía, se indica como tal: no se interpreta como 0%.</p><a href="https://app.smsvirtual.org/" target="_blank" rel="noopener noreferrer">Ver el origen en SMS Virtual <span aria-hidden="true">↗</span></a></div>
+        <div class="note-detail"><p>La disponibilidad y las tasas pueden cambiar después de la observación. Los valores se recopilaron el <strong>6 de diciembre de 2026</strong>. Conversión indicada por el catálogo: <strong>1 A = 900 COP</strong>. El precio de venta mostrado suma un margen fijo de <strong>3.000 COP</strong> al costo base; la vista USD usa <strong>1 USD = 3.500 COP</strong>. Son cálculos informativos, no precios ni cotizaciones oficiales de SMS Virtual. Cuando una tasa no se veía, se indica como tal: no se interpreta como 0%.</p><a href="https://app.smsvirtual.org/" target="_blank" rel="noopener noreferrer">Ver el origen en SMS Virtual <span aria-hidden="true">↗</span></a></div>
       </section>
     </main>
 

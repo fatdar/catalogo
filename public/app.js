@@ -4,6 +4,7 @@ const priceFilter = document.querySelector('#price-filter');
 const stockFilter = document.querySelector('#stock-filter');
 const successFilter = document.querySelector('#success-filter');
 const sortSelect = document.querySelector('#sort-by');
+const currencySelect = document.querySelector('#currency-select');
 const directionButton = document.querySelector('#sort-direction');
 const resultsCount = document.querySelector('#results-count');
 const noResults = document.querySelector('#no-results');
@@ -12,9 +13,14 @@ const heroTotal = document.querySelector('#hero-total');
 const metricTotal = document.querySelector('#metric-total');
 const metricVisible = document.querySelector('#metric-visible');
 const metricUnknown = document.querySelector('#metric-unknown');
+const themeToggle = document.querySelector('#theme-toggle');
 
+const COP_PER_A = 900;
+const USD_PER_COP = 3500;
+const MARGIN_COP = 3000;
 let catalog = [];
 let descending = false;
+let currency = currencySelect.value;
 
 function normalize(value) {
   return String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
@@ -26,11 +32,46 @@ function availabilityRank(label) {
   return 1;
 }
 
+function formatMoney(cop, currencyCode = currency) {
+  const amount = currencyCode === 'USD' ? cop / USD_PER_COP : cop;
+  return new Intl.NumberFormat(currencyCode === 'USD' ? 'en-US' : 'es-CO', {
+    style: 'currency',
+    currency: currencyCode,
+    minimumFractionDigits: currencyCode === 'USD' ? 2 : 0,
+    maximumFractionDigits: currencyCode === 'USD' ? 2 : 0
+  }).format(amount);
+}
+
 function safeText(value) {
   return String(value).replace(/[&<>"']/g, (character) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[character]);
 }
+
+function setTheme(theme) {
+  const isDark = theme === 'dark';
+  document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+  themeToggle.setAttribute('aria-label', isDark ? 'Activar modo claro' : 'Activar modo oscuro');
+  themeToggle.querySelector('.theme-icon').textContent = isDark ? '☀' : '☾';
+  themeToggle.querySelector('.theme-label').textContent = isDark ? 'MODO CLARO' : 'MODO OSCURO';
+  try {
+    localStorage.setItem('atlas-wa-theme', isDark ? 'dark' : 'light');
+  } catch {
+    // El selector sigue funcionando aunque el navegador bloquee el almacenamiento local.
+  }
+}
+
+let savedTheme = 'light';
+try {
+  savedTheme = localStorage.getItem('atlas-wa-theme') || 'light';
+} catch {
+  // Se conserva el tema claro como alternativa.
+}
+setTheme(savedTheme);
+themeToggle.addEventListener('click', () => {
+  setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+});
 
 function makeRow(item, index) {
   const rate = item.successPercent;
@@ -38,25 +79,33 @@ function makeRow(item, index) {
     ? '<span class="unknown-rate">Sin dato visible</span>'
     : `<span class="rate-value">${rate}%</span><span class="rate-track" aria-hidden="true"><i style="width:${rate}%"></i></span>`;
   const stockClass = item.availabilityRank === 1 ? 'stock-low' : item.availabilityRank === 2 ? 'stock-mid' : '';
+  const sourceCop = item.priceA * COP_PER_A;
+  const saleCop = sourceCop + MARGIN_COP;
+
   return `<tr>
     <td aria-label="Número de fila">${String(index + 1).padStart(3, '0')}</td>
     <td class="country-cell" data-label="País / opción"><span class="country-name">${safeText(item.option)}</span><span class="option-type">${safeText(item.modality)}</span></td>
     <td data-label="Tasa de éxito"><div class="rate-cell" aria-label="Tasa de éxito ${rate === null ? 'no visible' : `${rate}%`}">${rateMarkup}</div></td>
     <td data-label="Disponibilidad"><span class="stock-label ${stockClass}">${safeText(item.availability)}</span></td>
-    <td class="price-cell" data-label="Precio (A)">${item.priceA}<span>A</span></td>
+    <td class="price-cell" data-label="Base · venta">
+      <span class="price-a">${item.priceA} A</span>
+      <span class="price-base">Base ${formatMoney(sourceCop, 'COP')} COP</span>
+      <strong class="price-sale">${formatMoney(saleCop)} <small class="currency-code">${currency}</small></strong>
+      <span class="price-margin">Incluye ${formatMoney(MARGIN_COP, 'COP')} COP de margen</span>
+    </td>
   </tr>`;
 }
 
 function currentRows() {
   const term = normalize(searchInput.value.trim());
-  const maxPrice = priceFilter.value === 'all' ? Infinity : Number(priceFilter.value);
+  const maxPriceA = priceFilter.value === 'all' ? Infinity : Number(priceFilter.value);
   const minStock = stockFilter.value === 'all' ? null : Number(stockFilter.value);
   const minSuccess = successFilter.value === 'all' ? null : Number(successFilter.value);
   const field = sortSelect.value;
 
   return catalog.filter((item) => {
     if (term && !normalize(`${item.option} ${item.modality}`).includes(term)) return false;
-    if (item.priceA > maxPrice) return false;
+    if (item.priceA > maxPriceA) return false;
     if (minStock !== null && item.availabilityRank !== minStock) return false;
     if (minSuccess !== null && (item.successPercent === null || item.successPercent < minSuccess)) return false;
     return true;
@@ -66,6 +115,7 @@ function currentRows() {
       if (a.successPercent !== null && b.successPercent === null) return -1;
       return a.sourceIndex - b.sourceIndex;
     }
+
     let comparison;
     if (field === 'name') comparison = a.option.localeCompare(b.option, 'es');
     else if (field === 'availability') comparison = a.availabilityRank - b.availabilityRank;
@@ -88,6 +138,11 @@ function render() {
 for (const control of [searchInput, priceFilter, stockFilter, successFilter, sortSelect]) {
   control.addEventListener(control === searchInput ? 'input' : 'change', render);
 }
+
+currencySelect.addEventListener('change', () => {
+  currency = currencySelect.value;
+  render();
+});
 
 directionButton.addEventListener('click', () => {
   descending = !descending;

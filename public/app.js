@@ -90,7 +90,6 @@ function makeRow(item, index) {
     <td class="price-cell" data-label="Precio final">
       <span class="price-a">${item.priceA} A</span>
       <strong class="price-sale">${formatMoney(saleCop)} <small class="currency-code">${currency}</small></strong>
-      <span class="price-margin">Incluye ${formatMoney(MARGIN_COP, 'COP')} COP de margen</span>
     </td>
   </tr>`;
 }

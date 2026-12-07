@@ -159,7 +159,6 @@ a { color: inherit; }
 .price-cell > * { display: block; }
 .price-a { color: #819084; font-size: 10px; }
 .price-sale { margin-top: 3px; color: var(--coral-dark); font-size: 16px; font-weight: 600; }
-.price-margin { margin-top: 2px; color: #819084; font-size: 8px; font-weight: 400; }
 .loading-cell, .empty-row td { height: 96px !important; color: var(--ink-soft); font-size: 13px; text-align: center; }
 .no-results, .error-note { margin: 0; padding: 25px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 13px; text-align: center; }
 .error-note { color: var(--coral-dark); }
@@ -244,7 +243,6 @@ a { color: inherit; }
   .stock-label { padding: 5px 6px; font-size: 9px; }
   .price-cell { font-size: 12px; }
   .price-sale { font-size: 15px; }
-  .price-margin { font-size: 7px; }
   .catalog-table tbody tr.empty-row { display: block; }
   .catalog-table tbody tr.empty-row td { display: block; width: 100%; }
   .field-note { grid-template-columns: 42px 1fr; gap: 15px; padding: 42px 24px 46px; }
@@ -294,7 +292,6 @@ a { color: inherit; }
 :root[data-theme="dark"] .option-type,
 :root[data-theme="dark"] .unknown-rate,
 :root[data-theme="dark"] .price-a,
-:root[data-theme="dark"] .price-margin,
 :root[data-theme="dark"] .note-number { color: #aab9ad; }
 :root[data-theme="dark"] .rate-track { background: #425247; }
 :root[data-theme="dark"] .currency-code { color: #f3b19b; }

@@ -6,8 +6,9 @@
 - Incluir búsqueda por país u opción, filtros y ordenamiento por precio, disponibilidad y tasa de éxito.
 - Diseñar para móvil y escritorio con lectura clara y accesible.
 - Mantener explícito que los datos corresponden a una observación del 6 de diciembre de 2026, que la disponibilidad y las tasas pueden cambiar y que no se actualizan en tiempo real.
-- Conservar el precio fuente en A y calcular su base informativa a 900 COP por A; mostrar como precio de venta el costo base más el margen fijo de 3.000 COP solicitado previamente.
-- Permitir alternar el precio de venta entre COP y USD con una tasa fija de 1 USD = 3.500 COP; conservar visibles el valor A y su base en COP junto al precio de venta.
+- Conservar el precio fuente en A y calcular el precio final como (A × 900 COP) + 3.000 COP; no mostrar una línea separada para el precio base.
+- Permitir alternar el precio final entre COP y USD con una tasa fija de 1 USD = 3.500 COP; mantener visible el valor A junto al precio final.
+- No ofrecer enlaces que redirijan a la página original de SMS Virtual; conservar la atribución solo como texto informativo.
 - Dar más presencia visual al listado y ofrecer modo oscuro.
 - Usar referencias de diseño con una identidad visual propia; el resultado no debe verse genérico ni “hecho por IA”.
 

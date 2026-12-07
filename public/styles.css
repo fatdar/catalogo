@@ -48,12 +48,9 @@ a { color: inherit; }
 .brand-mark i { display: block; height: 2px; background: var(--ink); }
 .brand-mark i:nth-child(2) { width: 72%; background: var(--coral); }
 .brand-mark i:nth-child(3) { width: 88%; }
-.header-note, .source-link { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+.header-note { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
 .header-note { color: var(--ink-soft); display: inline-flex; align-items: center; gap: 9px; }
 .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--coral); }
-.source-link { text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 4px; transition: color .2s, border-color .2s; }
-.source-link:hover, .note-detail a:hover { color: var(--coral-dark); border-color: var(--coral); }
-.source-link span { color: var(--coral); font-size: 13px; }
 .theme-toggle { display: inline-flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: transparent; font-family: var(--mono); font-size: 9px; letter-spacing: .08em; cursor: pointer; transition: border-color .2s, background .2s, transform .2s; }
 .theme-toggle:hover { border-color: var(--coral); background: rgba(237,113,78,.08); transform: translateY(-1px); }
 .theme-icon { color: var(--coral-dark); font-size: 14px; line-height: 1; }
@@ -157,7 +154,6 @@ a { color: inherit; }
 .price-cell { color: var(--ink); font-family: var(--mono); font-size: 13px; font-weight: 500; text-align: right; white-space: nowrap; }
 .price-cell > * { display: block; }
 .price-a { color: #819084; font-size: 10px; }
-.price-base { margin-top: 3px; color: var(--ink-soft); font-size: 10px; }
 .price-sale { margin-top: 3px; color: var(--coral-dark); font-size: 16px; font-weight: 600; }
 .price-margin { margin-top: 2px; color: #819084; font-size: 8px; font-weight: 400; }
 .loading-cell, .empty-row td { height: 96px !important; color: var(--ink-soft); font-size: 13px; text-align: center; }
@@ -171,10 +167,8 @@ a { color: inherit; }
 .note-number span { color: var(--coral-dark); font-family: var(--serif); font-size: 44px; letter-spacing: -.08em; }
 .note-copy .eyebrow { margin-bottom: 12px; color: var(--coral-dark); }
 .note-copy h2 { font-size: clamp(28px, 3vw, 39px); }
-.note-detail p { margin: 0 0 16px; color: #53685c; font-size: 12px; line-height: 1.85; }
+.note-detail p { margin: 0; color: #53685c; font-size: 12px; line-height: 1.85; }
 .note-detail strong { color: var(--ink); font-weight: 600; }
-.note-detail a { color: var(--ink); border-bottom: 1px solid #aab3a5; padding-bottom: 3px; font-family: var(--mono); font-size: 10px; text-decoration: none; transition: color .2s, border-color .2s; }
-.note-detail a span { color: var(--coral-dark); }
 
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 104px; padding: 22px 6.25vw; }
 .footer-mark { font-size: 11px; }
@@ -196,7 +190,6 @@ a { color: inherit; }
 @media (max-width: 760px) {
   .site-header { height: 62px; padding: 0 22px; }
   .header-note { display: none; }
-  .source-link { font-size: 9px; }
   .theme-toggle { padding: 7px 8px; }
   .theme-label { display: none; }
   .hero { min-height: auto; grid-template-columns: 1fr; gap: 42px; padding: 64px 24px 66px; }
@@ -247,7 +240,6 @@ a { color: inherit; }
   .stock-label { padding: 5px 6px; font-size: 9px; }
   .price-cell { font-size: 12px; }
   .price-sale { font-size: 15px; }
-  .price-base { font-size: 9px; }
   .price-margin { font-size: 7px; }
   .catalog-table tbody tr.empty-row { display: block; }
   .catalog-table tbody tr.empty-row td { display: block; width: 100%; }
@@ -301,6 +293,5 @@ a { color: inherit; }
 :root[data-theme="dark"] .price-margin,
 :root[data-theme="dark"] .note-number { color: #aab9ad; }
 :root[data-theme="dark"] .rate-track { background: #425247; }
-:root[data-theme="dark"] .price-base { color: #c4d0c4; }
 :root[data-theme="dark"] .currency-code { color: #f3b19b; }
 .currency-code { color: var(--ink-soft); font-family: var(--mono); font-size: .62em; font-weight: 400; vertical-align: 1px; }

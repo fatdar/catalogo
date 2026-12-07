@@ -79,17 +79,15 @@ function makeRow(item, index) {
     ? '<span class="unknown-rate">Sin dato visible</span>'
     : `<span class="rate-value">${rate}%</span><span class="rate-track" aria-hidden="true"><i style="width:${rate}%"></i></span>`;
   const stockClass = item.availabilityRank === 1 ? 'stock-low' : item.availabilityRank === 2 ? 'stock-mid' : '';
-  const sourceCop = item.priceA * COP_PER_A;
-  const saleCop = sourceCop + MARGIN_COP;
+  const saleCop = item.priceA * COP_PER_A + MARGIN_COP;
 
   return `<tr>
     <td aria-label="Número de fila">${String(index + 1).padStart(3, '0')}</td>
     <td class="country-cell" data-label="País / opción"><span class="country-name">${safeText(item.option)}</span><span class="option-type">${safeText(item.modality)}</span></td>
     <td data-label="Tasa de éxito"><div class="rate-cell" aria-label="Tasa de éxito ${rate === null ? 'no visible' : `${rate}%`}">${rateMarkup}</div></td>
     <td data-label="Disponibilidad"><span class="stock-label ${stockClass}">${safeText(item.availability)}</span></td>
-    <td class="price-cell" data-label="Base · venta">
+    <td class="price-cell" data-label="Precio final">
       <span class="price-a">${item.priceA} A</span>
-      <span class="price-base">Base ${formatMoney(sourceCop, 'COP')} COP</span>
       <strong class="price-sale">${formatMoney(saleCop)} <small class="currency-code">${currency}</small></strong>
       <span class="price-margin">Incluye ${formatMoney(MARGIN_COP, 'COP')} COP de margen</span>
     </td>

@@ -27,6 +27,57 @@ function normalize(value) {
   return String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
 }
 
+const COUNTRY_CODES = Object.freeze({
+  'filipinas': 'PH', 'colombia': 'CO', 'canada': 'CA', 'tailandia': 'TH',
+  'estados unidos': 'US', 'estados unidos premium': 'US', 'japon': 'JP', 'mexico': 'MX',
+  'brasil': 'BR', 'australia': 'AU', 'indonesia': 'ID', 'chile': 'CL',
+  'sudafrica': 'ZA', 'palestina': 'PS', 'mongolia': 'MN', 'senegal': 'SN',
+  'suazilandia (esuatini)': 'SZ', 'yibuti': 'DJ', 'tanzania': 'TZ', 'vietnam': 'VN',
+  'togo': 'TG', 'madagascar': 'MG', 'marruecos': 'MA', 'comoras': 'KM',
+  'seychelles': 'SC', 'mozambique': 'MZ', 'reino unido': 'GB', 'sudan del sur': 'SS',
+  'san vicente y las granadinas': 'VC', 'guinea-bisau': 'GW', 'antigua y barbuda': 'AG',
+  'brunei': 'BN', 'guadalupe': 'GP', 'belice': 'BZ', 'namibia': 'NA',
+  'dominica': 'DM', 'barbados': 'BB', 'santa lucia': 'LC', 'aruba': 'AW',
+  'nueva caledonia': 'NC', 'santo tome y principe': 'ST', 'eritrea': 'ER',
+  'islas caiman': 'KY', 'anguila': 'AI', 'guayana francesa': 'GF', 'sierra leona': 'SL',
+  'uzbekistan': 'UZ', 'bolivia': 'BO', 'lesoto': 'LS', 'guinea': 'GN',
+  'tayikistan': 'TJ', 'ghana': 'GH', 'libia': 'LY', 'republica democratica del congo': 'CD',
+  'niue': 'NU', 'argelia': 'DZ', 'afganistan': 'AF', 'butan': 'BT',
+  'fiyi': 'FJ', 'mali': 'ML', 'botsuana': 'BW', 'granada': 'GD',
+  'turkmenistan': 'TM', 'nicaragua': 'NI', 'niger': 'NE', 'albania': 'AL',
+  'somalia': 'SO', 'papua nueva guinea': 'PG', 'jamaica': 'JM', 'maldivas': 'MV',
+  'chad': 'TD', 'guyana': 'GY', 'guatemala': 'GT', 'bahamas': 'BS',
+  'malaui': 'MW', 'ecuador': 'EC', 'venezuela': 'VE', 'uganda': 'UG',
+  'tunez': 'TN', 'benin': 'BJ', 'liberia': 'LR', 'georgia': 'GE',
+  'burundi': 'BI', 'gabon': 'GA', 'kirguistan': 'KG', 'panama': 'PA',
+  'cuba': 'CU', 'montserrat': 'MS', 'mauricio': 'MU', 'etiopia': 'ET',
+  'honduras': 'HN', 'libano': 'LB', 'ruanda': 'RW', 'reunion': 'RE',
+  'surinam': 'SR', 'camboya': 'KH', 'laos': 'LA', 'islandia': 'IS',
+  'hong kong': 'HK', 'guinea ecuatorial': 'GQ', 'gambia': 'GM', 'cabo verde': 'CV',
+  'burkina faso': 'BF', 'haiti': 'HT', 'san cristobal y nieves': 'KN',
+  'azerbaiyan': 'AZ', 'republica dominicana': 'DO', 'trinidad y tobago': 'TT',
+  'samoa': 'WS', 'costa rica': 'CR', 'barein': 'BH', 'uruguay': 'UY',
+  'siria': 'SY', 'armenia': 'AM', 'catar': 'QA', 'iran': 'IR',
+  'myanmar': 'MM', 'timor-leste': 'TL', 'banglades': 'BD', 'congo': 'CG',
+  'peru': 'PE', 'sudan': 'SD', 'costa de marfil': 'CI',
+  'republica centroafricana': 'CF', 'puerto rico': 'PR', 'irak': 'IQ',
+  'paraguay': 'PY', 'serbia': 'RS', 'yemen': 'YE', 'oman': 'OM',
+  'nueva zelanda': 'NZ', 'kuwait': 'KW', 'macao': 'MO', 'india': 'IN',
+  'bielorrusia': 'BY', 'el salvador': 'SV', 'israel': 'IL', 'turquia': 'TR',
+  'taiwan': 'TW', 'singapur': 'SG'
+});
+
+function flagEmoji(option) {
+  const code = COUNTRY_CODES[normalize(option)];
+  if (!code) return '🌐';
+  return [...code].map((letter) => String.fromCodePoint(127397 + letter.charCodeAt(0))).join('');
+}
+
+function whatsappPurchaseLink(item, saleCop) {
+  const message = `Hola, quiero comprar el número ${item.option} para WhatsApp (${item.modality}). Precio mostrado: ${formatMoney(saleCop)}.`;
+  return `https://wa.me/573241570682?text=${encodeURIComponent(message)}`;
+}
+
 function availabilityRank(label) {
   if (label === 'Más de 10.000') return 3;
   if (label === 'Más de 1.000') return 2;
@@ -84,13 +135,14 @@ function makeRow(item, index) {
 
   return `<tr>
     <td aria-label="Número de fila">${String(index + 1).padStart(3, '0')}</td>
-    <td class="country-cell" data-label="País / opción"><span class="country-name">${safeText(item.option)}</span><span class="option-type">${safeText(item.modality)}</span></td>
+    <td class="country-cell" data-label="País / opción"><div class="country-heading"><span class="country-flag" aria-hidden="true">${flagEmoji(item.option)}</span><span class="country-name">${safeText(item.option)}</span></div><span class="option-type">${safeText(item.modality)}</span></td>
     <td data-label="Tasa de éxito"><div class="rate-cell" aria-label="Tasa de éxito ${rate === null ? 'no visible' : `${rate}%`}">${rateMarkup}</div></td>
     <td data-label="Disponibilidad"><span class="stock-label ${stockClass}">${safeText(item.availability)}</span></td>
     <td class="price-cell" data-label="Precio final">
       <span class="price-a">${item.priceA} A</span>
       <strong class="price-sale">${formatMoney(saleCop)} <small class="currency-code">${currency}</small></strong>
     </td>
+    <td class="purchase-cell"><a class="purchase-button" href="${whatsappPurchaseLink(item, saleCop)}" aria-label="Comprar ${safeText(item.option)} por WhatsApp">Comprar <span aria-hidden="true">↗</span></a></td>
   </tr>`;
 }
 
@@ -128,7 +180,7 @@ function render() {
   const filtered = currentRows();
   rowsHost.innerHTML = filtered.length
     ? filtered.map((item, index) => makeRow(item, index)).join('')
-    : '<tr class="empty-row"><td colspan="5">No hay opciones con estos criterios.</td></tr>';
+    : '<tr class="empty-row"><td colspan="6">No hay opciones con estos criterios.</td></tr>';
   noResults.hidden = filtered.length > 0;
   resultsCount.innerHTML = `<strong>${filtered.length}</strong> de <strong>${catalog.length}</strong> opciones`;
 }
